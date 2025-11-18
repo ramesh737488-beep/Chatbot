@@ -1,0 +1,10 @@
+flask
+flask-cors
+transformers
+torch
+bitsandbytes
+accelerate
+sentence-transformers
+chromadb
+gdown
+python-dotenv

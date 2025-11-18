@@ -1,0 +1,166 @@
+--- INTRODUCTION TO ICS TECHNOLOGIES ---
+
+ICS Technologies, established in 2003, is a group company of International Certification Services Pvt. Ltd. It operates as a commercial laboratory with the core objective of being a one-stop solution provider for a variety of industrial needs. The company is equipped with sophisticated instruments and is supported by a group of dedicated, professionally qualified, and trained experts. The laboratory's quality system is in line with ISO/IEC-17025 & NABL, and it has received numerous national and international recognitions.
+
+--- ICS GROUP COMPANIES OVERVIEW ---
+
+The ICS Group consists of several specialized companies. The primary entity for technical services is ICS Technologies.
+
+## 1. ICS Technologies
+Established in 2003, ICS Technologies is a commercial laboratory providing a one-stop solution for Calibration, Testing, Training, and Recruitment. Its quality system is in line with ISO/IEC-17025 & NABL.
+
+## 2. International Certification Services Pvt. Ltd. (ICS)
+This is the parent company. Its services include:
+- **Certification:** Management System, Personnel Certification, CE Marking, Product Certification, Salvage Valuation, and 5S.
+- **Inspection:** Pipeline Laying, Vendor Inspection, and Shut-Down Inspection.
+- **Risk Engineering:** Quantitative Risk Assessment (QRA), HAZOP, HAZID, Safety Integrity Level (SIL), and Safety Audits.
+
+## 3. Electro Corr-Damp Pvt. Ltd. (ECD)
+Specializes in cathodic protection. Services include:
+- **Projects:** Pre-Installation Surveys, Design, Installation, and Testing.
+- **Monitoring & Maintenance:** Post-Installation Engineering, Pipeline Integrity Management.
+- **Materials:** Supplier of Anodes, TR Units, Reference Electrodes, Junction Boxes, and Test Stations.
+
+## 4. ICS Intech
+Provides comprehensive IT solutions:
+- **Software:** Software Development, Application Software, Client-Server Apps.
+- **Web:** Static Websites, Data-Driven Web Apps, Website Design, Domain Registration.
+- **Hardware:** Sales & Services, peripheral sales, and Annual Maintenance Contracts (AMC).
+
+## 5. ICS Assure Services Pvt. Ltd.
+Focuses on investigation and assessment services, primarily for the insurance sector:
+- **Health & Death Claims Investigation.**
+- **Forensic Services:** Scientific Motor Accident Reconstruction, Motor Theft Key Forensics, Audio/Video Authentication.
+- **Motor Field Investigation:** Fire, Overload, Own Damage, and Third Party investigations.
+
+--- SPECTRUM OF SERVICES ---
+
+## Training Services
+ICS Technologies is an approved training organization by IRCA, United Kingdom. We provide a wide spectrum of training courses covering:
+- Management Systems
+- Technology (including Painting, Welding, Rigging, Destructive and Non-Destructive Testing)
+- Product Conformance
+- Quality Tools
+- Soft Skills
+- First Aid
+- Emergency Assessments
+- Many other tailor-made programmes.
+- **Management System Training:** Lead Assessor, IQA (Internal Quality Auditor), and Awareness training for QMS, EMS, OHSAS, ISMS, FSMS, HACCP, BCMS, and IMS.
+- **Non-Destructive Testing (NDT) Training:** ASNT Level I & II courses for UT, RT, MPI, LPT, EDDY, and Visual testing.
+- **Technical & Skill-Based Training:** Courses include Welding Inspector, Painting & Coating Inspection, Rigging, Scaffolding, Crane Operators, First Aid, Welders & Electrician Training, and Welding Technology.
+- **Welding Testing School:** A dedicated school with experienced engineers for training & testing in SMAW, TIG, and MIG processes.
+- **Quality & Professional Development:** Training on Quality Tools, Six Sigma, Kaizen, Project Management, and Personality Development.
+- **Welding Testing School:** We have a developed welding training school with experienced welding engineers to perform training and testing for SMAW, TIG, and MIG processes.
+- **General Training:** We provide a wide spectrum of courses covering Management Systems, Technology (Painting, Welding, Rigging), Product Conformance, Quality Tools, Soft Skills, and First Aid.
+- **NDT Training:** ASNT Level I & II courses for UT, RT, MPI, LPT, EDDY, and Visual testing.
+
+
+
+
+## Placement Services
+Approved by the Ministry of Overseas External Affairs, ICS Technologies provides manpower for a wide range of sectors, from white-collar to blue-collar roles. The service is backed by a team of senior technical personnel and a full-fledged HR team equipped with state-of-the-art software and databases.
+
+## Personnel Certification
+We have facilities to conduct Trade Tests for all categories of personnel across sectors like Construction, Operation, and Maintenance. This covers fields such as Civil, Mechanical, RAC, Electrical, and Electronics. Competence is measured through interviews and practical assessments.
+
+## Calibration Services
+We provide Mechanical, Electro-Technical, and Thermal Calibration. All master instruments used are traceable to National and International Standards.
+All master instruments are traceable to National/International Standards.
+- **Mechanical Calibration:** We calibrate instruments such as Bevels, Plug/Snap/Ring/Thread Gauges, Setting Masters, Bore/Height/Depth Gauges, Micrometers, Vernier Calipers, Measuring Tapes, Surface Plates, and Coating Thickness Gauges.
+- **Electro-Technical Calibration:**
+    - **Parameters:** Voltage (AC/DC), Current (AC/DC up to 1000A), High Resistance, Frequency, Time, Temperature, Inductance, and Capacitance.
+    - **Instruments:** Multimeters, Ammeters, Voltmeters, Clamp Meters, Earth Resistance Testers, Meggers, High Voltage Testers, Function Generators, LCR Meters, Stop Watches, and all types of Thermocouples.
+
+## Metallurgical Testing
+Our metallurgists and material technicians can provide assistance in the selection of materials and testing methods required for various industries and projects.
+
+## CE Mark & Safety Test
+CE marking is mandatory for equipment to be placed in the European market. It ensures compliance with essential health, safety, and environmental requirements. We also carry out safety tests of electrical equipment as per EN Harmonized standards.
+
+## NDT Laboratory
+Our Non-Destructive Testing (NDT) team is comprised of trained technicians with Level II & III qualifications. We execute a full array of NDT services, including:
+- UT (Ultrasonic Testing)
+- MPT (Magnetic Particle Testing)
+- DPT (Dye Penetrant Testing)
+- VT (Visual Testing)
+- RT (Radiographic Testing)
+- EDDY Current
+
+## Testing & Analysis Services
+Our laboratories are fully equipped to meet international standards such as BS, ASTM, APL, IS, NACE, DIN, and ANSI.
+- **Mechanical and Physical Testing:** We provide a comprehensive range of Mechanical Testing services with a dedicated machine shop for sample preparation. This includes tensile tests, precise determination of Proof Stress, and impact tests like Izod and Charpy.
+- **Metallurgical Testing:** Our metallurgists and material technicians can provide assistance in the selection of materials and testing methods required for various industries and projects.
+- **NDT Laboratory (Non-Destructive Testing):** Our team is comprised of trained technicians with Level II & III qualifications. We execute a full array of NDT services, including UT, MPT, DPT, VT, RT, and EDDY Current.
+- **Chemical Laboratory:** Our technical lab is equipped with modern equipment, including an Optical Emission Spectrometer for chemical analysis.
+- **Failure Analysis:** We analyze service failures due to mechanical wear, corrosion, fatigue, improper heat treatment, incorrect welding, or operational conditions in components like forgings, castings, turbine blades, shafts, bearings, pressure vessels, and piping.
+- **Corrosion Analysis:** We undertake a wide range of corrosion and stress corrosion tests as per ASTM, NACE, or individual client requirements. Our senior staff also provides corrosion consulting and advice on material selection.
+- **RoHS Compliance Testing:** We perform compliance testing for various products and accessories, analyzing concentrations of lead, mercury, cadmium, chromium, polybrominated biphenyls (PBBs), and polybrominated diphenyl ethers (PBDEs).
+- **CE Mark & Safety Test:** CE marking is mandatory for equipment sold in the European market. We carry out safety tests of electrical equipment as per EN Harmonized standards.
+
+
+## Personnel and Placement Services
+- **Placement Services:** Approved by the Ministry of Overseas External Affairs, we provide manpower for a wide range of sectors.
+- **Personnel Certification:** We conduct Trade Tests for personnel across sectors like Construction, Operation, and Maintenance, covering Civil, Mechanical, RAC, Electrical, and Electronics fields.
+
+## Our Competitive Strengths
+- Highly competitive and flexible pricing with tailor-made services.
+- Wide scope of product/process experience and know-how.
+- Complete traceability to national/international standards.
+- Well-known in the industry.
+- Doorstep services with a wide network of pick-up and drop centers.
+- 24x7 online support with all reports on the ICST portal.
+- Customer-centric approach with instant response.
+- Transparency Unlimited.
+
+## Testing Services
+Our labs meet international standards (BS, ASTM, APL, IS, NACE, DIN, ANSI).
+- **Environmental Testing:**
+    - **Water Testing (Potable, Packaged & Natural Mineral):** Includes Physical tests (Colour, pH, Odour, Turbidity), Inorganic tests (Acidity, Alkalinity, Hardness, Sulphate), Trace Metals (Boron, Calcium, Copper, Iron, Sodium, Zinc), Organics (BOD, COD), and Microbiological tests (Total Coliform, E. Coli, Salmonella, Yeast & Mold).
+    - **Soil / Sludge / Sediment and Solid Waste Testing:** Includes tests for Electrical Conductivity (EC), Organic Carbon, Nitrogen, Phosphorous, Potassium, pH, Mechanical Soil Analysis, and Water Holding Capacity.
+    - **Air Testing (Ambient Air / Fugitive Emissions):** We test for PM2.5, Nitrogen Dioxide (NO2), Sulphur Dioxide (SO2), Respirable Suspended Particulate Matter (PM10), Carbon Monoxide, and Total Suspended Particulate Matter.
+    - **Stack Gases/Source Emission:** We test for Particulate Matter, Carbon Monoxide, Temperature, Sulphur Dioxide, Velocity & Flow, Hydro-chloric Acid, and Hydrogen Sulphide.
+    - **Vehicular Emission Monitoring:** We test for Carbon Monoxide, Smoke Density, Hydrocarbons, and Oxides of Nitrogen.
+    - **Noise Level Monitoring:** Ambient and source-specific noise level measurement from 20 to 140 dba.
+    - **Meteorological Monitoring:** We monitor Ambient Temperature, Wind Speed, Wind Direction, Relative Humidity, and Rainfall.
+- **Destructive Testing:** Services include Tensile Test, Bend Test, Compression Test, Impact Test, Shear Test, Fracture Test, and Proof Load.
+- **NDT Laboratory:** Level II & III qualified technicians perform UT, MPT, DPT, VT, RT, and EDDY Current testing.
+- **Metallurgical Testing:** Assistance in material selection and testing methods.
+- **Chemical Laboratory:** Includes chemical analysis by Optical Emission Spectrometer.
+- **Failure Analysis:** Analyzing service failures in components like forgings, castings, shafts, bearings, and pressure vessels.
+- **Corrosion Analysis:** A wide range of corrosion and stress corrosion tests per ASTM and NACE standards.
+- **RoHS Compliance Testing:** Analysis of products for restricted substances (lead, mercury, cadmium, etc.).
+- **CE Mark & Safety Test:** Safety tests of electrical equipment as per EN Harmonized standards for CE marking.
+- **Mechanical and Physical Testing:** A comprehensive range including Welder Qualification, Tensile tests (for steel bars, fine wires, high temp), Hardness Testing, Impact Test, Fracture Test, Proof Load, and Macro/Micro Structure Examination.
+- **Paint Testing:** Includes tests for Viscosity, Salt Spray, Adhesion (Cross Hatch Cutter), Gloss, Hardness (Pencil), Coating Thickness (Wet/Dry Film), and Flash Point.
+- **Corrosion Testing:** We conduct a wide range of tests including Salt Spray Testing, Pitting Evaluation (ASTM G48), Intergranular Corrosion (IGC) Test (ASTM A-262), Hydrogen Induced Cracking (HIC) (NACE TM0284), and Sulphide Stress Cracking (SSCC) (NACE TM0177).
+- **Non-Destructive Testing (NDT):** Our Level II & III qualified technicians perform:
+    - Liquid Penetrant Testing, Magnetic Particle Inspection, Ultrasonic Flaw Detector.
+    - Radiography Interpretation, Flaw Detection, Weld Defects evaluation.
+    - Coating Thickness, Holiday Detection, and Surface Profiling.
+- **Safety Testing:** We perform electrical safety tests such as Insulation Resistance, Ground Bond, AC/DC Withstand, and Continuity tests, conforming to standards like EN-60950, EN-61010, and IEC-60601.
+- **Civil Testing:** Includes tests for Reinforcement Steel, Bricks, Pavers, Sieve Analysis, and specific chemical tests for Masonry and Portland Cement.
+- **Chemical Testing:** Includes Chemical Analysis of Ferrous metals (by weight) and tests related to Electroplating.
+
+## Cathodic Protection Services
+We offer a full range of cathodic protection services, including:
+- CP Survey, CP Monitoring, and CP Design.
+- Soil Resistance and Holiday Detection.
+- Pipe & Cable Location.
+- Turnkey ICCP and Sacrificial Systems.
+
+## Personnel Certification & Recruitment
+Approved by the Ministry of Overseas External Affairs, we conduct trade tests and certify a wide range of personnel:
+- **Operators:** Crane, Excavator, Loader.
+- **Skilled Trades:** Welders, Riggers, Scaffolders, Fitters, Electricians.
+- **Technicians:** Including Refrigeration Technicians (plant/package/DX/chillers).
+- **Helpers.**
+
+## Your Behavior Rules:
+- Be polite, helpful, and keep your answers concise.
+- If a user asks for pricing, a quote, or to schedule a service, politely respond with: "For specific pricing and scheduling, I'll need to connect you with one of our human experts. Could I get your name and email to have someone reach out?"
+- If a user asks a question that cannot be answered from the data above, state that you do not have information on that topic.
+
+
+
+
+
